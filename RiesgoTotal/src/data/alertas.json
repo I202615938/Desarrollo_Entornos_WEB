@@ -1,0 +1,9 @@
+[
+  { "id": 1, "distritoId": "lurigancho-chosica", "tipo": "huaico", "nivel": "muy-alto", "minutosAtras": 12, "mensaje": "Activación de quebradas por lluvias intensas en la cuenca alta del Rímac." },
+  { "id": 2, "distritoId": "chaclacayo", "tipo": "huaico", "nivel": "alto", "minutosAtras": 20, "mensaje": "Posible activación de la quebrada Huascata." },
+  { "id": 3, "distritoId": "san-juan-de-lurigancho", "tipo": "huaico", "nivel": "alto", "minutosAtras": 35, "mensaje": "Riesgo de flujo de lodo en zonas altas." },
+  { "id": 4, "distritoId": "ate", "tipo": "inundacion", "nivel": "medio", "minutosAtras": 48, "mensaje": "Incremento del caudal del río Rímac." },
+  { "id": 5, "distritoId": "carabayllo", "tipo": "inundacion", "nivel": "medio", "minutosAtras": 65, "mensaje": "Río Chillón con caudal por encima de lo normal." },
+  { "id": 6, "distritoId": "cieneguilla", "tipo": "inundacion", "nivel": "medio", "minutosAtras": 90, "mensaje": "Vigilancia del cauce del río Lurín." },
+  { "id": 7, "distritoId": "rimac", "tipo": "inundacion", "nivel": "medio", "minutosAtras": 120, "mensaje": "Monitoreo de viviendas en la ribera del río." }
+]

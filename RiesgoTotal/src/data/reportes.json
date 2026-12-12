@@ -1,0 +1,6 @@
+[
+  { "id": 1, "tipo": "huaico", "distritoId": "lurigancho-chosica", "ubicacion": "Quebrada Quirio, altura del puente", "descripcion": "Bajada de lodo y piedras por la quebrada, la pista está bloqueada.", "minutosAtras": 5 },
+  { "id": 2, "tipo": "inundacion", "distritoId": "ate", "ubicacion": "Cerca al colegio de Santa Clara", "descripcion": "El río está muy crecido y el agua llega a la berma.", "minutosAtras": 18 },
+  { "id": 3, "tipo": "desborde", "distritoId": "carabayllo", "ubicacion": "Ribera del Chillón, km 22", "descripcion": "Desborde en zona de chacras, sin viviendas afectadas por ahora.", "minutosAtras": 60 },
+  { "id": 4, "tipo": "otro", "distritoId": "chaclacayo", "ubicacion": "Av. Nicolás Ayllón, frente al grifo", "descripcion": "Caída de rocas pequeñas sobre la carretera Central.", "minutosAtras": 120 }
+]

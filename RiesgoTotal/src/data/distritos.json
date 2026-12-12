@@ -1,0 +1,167 @@
+[
+  {
+    "id": "lurigancho-chosica",
+    "nombre": "Lurigancho-Chosica",
+    "departamento": "Lima",
+    "nivel": "muy-alto",
+    "riesgos": ["huaico", "inundacion"],
+    "riesgoPrincipal": "huaico",
+    "descripcion": "Distrito atravesado por el río Rímac y varias quebradas que se activan con lluvias intensas en la sierra. Zonas como Quebrada Quirio, Pedregal y Carossio tienen historial de huaicos.",
+    "mapa": { "x": 520, "y": 160 },
+    "evacuacion": [
+      { "nombre": "Estadio Municipal de Chosica", "direccion": "Av. Lima Sur s/n", "distancia": "0.8 km" },
+      { "nombre": "Parque Echenique", "direccion": "Jr. Trujillo cdra. 2", "distancia": "1.2 km" },
+      { "nombre": "I.E. Santa Rosa (zona alta)", "direccion": "Av. 28 de Julio 450", "distancia": "1.9 km" }
+    ]
+  },
+  {
+    "id": "chaclacayo",
+    "nombre": "Chaclacayo",
+    "departamento": "Lima",
+    "nivel": "alto",
+    "riesgos": ["huaico", "inundacion"],
+    "riesgoPrincipal": "huaico",
+    "descripcion": "Ubicado en la margen del río Rímac, con quebradas como Huascata y Los Cóndores que pueden activarse en temporada de lluvias (diciembre a abril).",
+    "mapa": { "x": 420, "y": 200 },
+    "evacuacion": [
+      { "nombre": "Plaza de Armas de Chaclacayo", "direccion": "Av. Alfredo Benavides s/n", "distancia": "0.6 km" },
+      { "nombre": "Complejo deportivo Los Cóndores", "direccion": "Calle Las Palmeras 120", "distancia": "1.4 km" },
+      { "nombre": "Losa deportiva Morón", "direccion": "Jr. Morón cdra. 3", "distancia": "2.1 km" }
+    ]
+  },
+  {
+    "id": "san-juan-de-lurigancho",
+    "nombre": "San Juan de Lurigancho",
+    "departamento": "Lima",
+    "nivel": "alto",
+    "riesgos": ["huaico"],
+    "riesgoPrincipal": "huaico",
+    "descripcion": "Distrito con viviendas en laderas y quebradas secas. Las lluvias fuertes pueden generar flujos de lodo y caída de rocas en las partes altas.",
+    "mapa": { "x": 250, "y": 125 },
+    "evacuacion": [
+      { "nombre": "Parque Zonal Huiracocha", "direccion": "Av. Próceres de la Independencia", "distancia": "1.0 km" },
+      { "nombre": "Estadio Municipal de SJL", "direccion": "Av. Wiesse s/n", "distancia": "1.7 km" },
+      { "nombre": "Plaza Bayóvar", "direccion": "Av. Santa Rosa de Lima", "distancia": "2.4 km" }
+    ]
+  },
+  {
+    "id": "ate",
+    "nombre": "Ate",
+    "departamento": "Lima",
+    "nivel": "medio",
+    "riesgos": ["inundacion", "huaico"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "Zonas cercanas al cauce del río Rímac (Huaycán, Santa Clara) pueden verse afectadas por desbordes e inundaciones cuando sube el caudal.",
+    "mapa": { "x": 315, "y": 215 },
+    "evacuacion": [
+      { "nombre": "Parque Zonal Cahuide", "direccion": "Av. Separadora Industrial", "distancia": "1.1 km" },
+      { "nombre": "Plaza de Vitarte", "direccion": "Av. Nicolás Ayllón cdra. 54", "distancia": "1.6 km" },
+      { "nombre": "Estadio de Huaycán", "direccion": "Av. José Carlos Mariátegui", "distancia": "3.0 km" }
+    ]
+  },
+  {
+    "id": "carabayllo",
+    "nombre": "Carabayllo",
+    "departamento": "Lima",
+    "nivel": "medio",
+    "riesgos": ["inundacion", "huaico"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "El río Chillón atraviesa el distrito. En temporada de lluvias el aumento de caudal puede afectar zonas agrícolas y asentamientos cercanos a la ribera.",
+    "mapa": { "x": 200, "y": 45 },
+    "evacuacion": [
+      { "nombre": "Plaza de Armas de Carabayllo", "direccion": "Av. Túpac Amaru km 22", "distancia": "0.9 km" },
+      { "nombre": "Estadio Municipal de Carabayllo", "direccion": "Jr. Bolognesi s/n", "distancia": "1.5 km" },
+      { "nombre": "Parque El Progreso", "direccion": "Av. Universitaria Norte", "distancia": "2.2 km" }
+    ]
+  },
+  {
+    "id": "rimac",
+    "nombre": "Rímac",
+    "departamento": "Lima",
+    "nivel": "medio",
+    "riesgos": ["inundacion"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "Las viviendas ubicadas en la ribera del río Rímac son vulnerables a desbordes cuando el caudal aumenta por lluvias en la parte alta de la cuenca.",
+    "mapa": { "x": 170, "y": 170 },
+    "evacuacion": [
+      { "nombre": "Alameda de los Descalzos", "direccion": "Jr. Manco Cápac", "distancia": "0.5 km" },
+      { "nombre": "Plaza de Acho (exteriores)", "direccion": "Jr. Hualgayoc 332", "distancia": "0.9 km" },
+      { "nombre": "Parque Ramón Castilla", "direccion": "Av. Amancaes", "distancia": "1.8 km" }
+    ]
+  },
+  {
+    "id": "comas",
+    "nombre": "Comas",
+    "departamento": "Lima",
+    "nivel": "bajo",
+    "riesgos": ["inundacion"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "Riesgo bajo en general. Las zonas cercanas al río Chillón deben mantenerse atentas a los avisos durante la temporada de lluvias.",
+    "mapa": { "x": 165, "y": 95 },
+    "evacuacion": [
+      { "nombre": "Parque Zonal Sinchi Roca", "direccion": "Av. Universitaria cdra. 77", "distancia": "1.0 km" },
+      { "nombre": "Plaza Cívica de Comas", "direccion": "Av. Túpac Amaru km 11", "distancia": "1.3 km" },
+      { "nombre": "Estadio Municipal de Comas", "direccion": "Av. Belaúnde s/n", "distancia": "2.0 km" }
+    ]
+  },
+  {
+    "id": "cieneguilla",
+    "nombre": "Cieneguilla",
+    "departamento": "Lima",
+    "nivel": "medio",
+    "riesgos": ["inundacion", "huaico"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "El río Lurín puede desbordarse en temporada de lluvias, afectando zonas de cultivo, restaurantes campestres y viviendas cercanas al cauce.",
+    "mapa": { "x": 390, "y": 300 },
+    "evacuacion": [
+      { "nombre": "Plaza de Armas de Cieneguilla", "direccion": "Av. Nueva Toledo s/n", "distancia": "0.7 km" },
+      { "nombre": "Complejo deportivo municipal", "direccion": "Calle Los Álamos 200", "distancia": "1.6 km" },
+      { "nombre": "Losa Tambo Viejo", "direccion": "Av. Tambo Viejo", "distancia": "2.5 km" }
+    ]
+  },
+  {
+    "id": "pachacamac",
+    "nombre": "Pachacámac",
+    "departamento": "Lima",
+    "nivel": "bajo",
+    "riesgos": ["inundacion"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "Riesgo bajo. La parte baja del valle de Lurín puede presentar aniegos puntuales con lluvias intensas.",
+    "mapa": { "x": 260, "y": 345 },
+    "evacuacion": [
+      { "nombre": "Plaza de Armas de Pachacámac", "direccion": "Av. Paul Poblet s/n", "distancia": "0.6 km" },
+      { "nombre": "Estadio de Manchay", "direccion": "Av. Víctor Malásquez", "distancia": "2.3 km" },
+      { "nombre": "Parque Quebrada Verde", "direccion": "Calle Lurín 150", "distancia": "2.8 km" }
+    ]
+  },
+  {
+    "id": "cercado-de-lima",
+    "nombre": "Cercado de Lima",
+    "departamento": "Lima",
+    "nivel": "bajo",
+    "riesgos": ["inundacion"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "Riesgo bajo. Las zonas cercanas a la ribera del Rímac (Monserrate, Barrios Altos) deben seguir las indicaciones ante aumento del caudal.",
+    "mapa": { "x": 145, "y": 205 },
+    "evacuacion": [
+      { "nombre": "Parque de la Exposición", "direccion": "Av. 28 de Julio", "distancia": "0.8 km" },
+      { "nombre": "Plaza San Martín", "direccion": "Jr. de la Unión", "distancia": "1.0 km" },
+      { "nombre": "Campo de Marte", "direccion": "Av. de la Peruanidad", "distancia": "2.0 km" }
+    ]
+  },
+  {
+    "id": "callao",
+    "nombre": "Callao",
+    "departamento": "Callao",
+    "nivel": "bajo",
+    "riesgos": ["inundacion"],
+    "riesgoPrincipal": "inundacion",
+    "descripcion": "Riesgo bajo de inundación por desborde en la desembocadura del río Rímac. Atento también a avisos de oleaje anómalo.",
+    "mapa": { "x": 60, "y": 190 },
+    "evacuacion": [
+      { "nombre": "Plaza Grau", "direccion": "Av. Manco Cápac", "distancia": "0.7 km" },
+      { "nombre": "Estadio Miguel Grau", "direccion": "Av. Guardia Chalaca", "distancia": "1.5 km" },
+      { "nombre": "Parque Fernando Carozzi", "direccion": "Av. Sáenz Peña", "distancia": "2.2 km" }
+    ]
+  }
+]

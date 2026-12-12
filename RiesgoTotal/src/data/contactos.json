@@ -1,0 +1,8 @@
+[
+  { "id": "bomberos", "nombre": "Bomberos", "numero": "116", "descripcion": "Incendios, rescates y emergencias", "imagen": "/img/contactos/bomberos.jpg" },
+  { "id": "policia", "nombre": "Policía", "numero": "105", "descripcion": "Seguridad y emergencias policiales", "imagen": "/img/contactos/policia.png" },
+  { "id": "defensa-civil", "nombre": "Defensa Civil", "numero": "115", "descripcion": "Emergencias por desastres naturales", "imagen": "/img/contactos/defensa-civil.png" },
+  { "id": "samu", "nombre": "SAMU", "numero": "106", "descripcion": "Atención médica de urgencia", "imagen": "/img/contactos/samu.png" },
+  { "id": "indeci", "nombre": "INDECI", "numero": "012259898", "numeroVisible": "(01) 225-9898", "descripcion": "Central del Instituto Nacional de Defensa Civil", "imagen": "/img/contactos/indeci.png" },
+  { "id": "cruz-roja", "nombre": "Cruz Roja Peruana", "numero": "012660481", "numeroVisible": "(01) 266-0481", "descripcion": "Ayuda humanitaria y primeros auxilios", "imagen": "/img/contactos/cruz-roja.png" }
+]
