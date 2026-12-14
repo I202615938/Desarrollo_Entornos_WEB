@@ -12,7 +12,7 @@ export default function Header({ vistaActiva, onSeleccionarVista }) {
   return (
     <header className="site-header">
       <button type="button" className="brand-group" onClick={() => seleccionar("inicio")}>
-        <img className="logo-img" src="/img/logo-rt.png" alt="" />
+        <img className="logo-img" src={`${import.meta.env.BASE_URL}img/logo-rt.png`} alt="" />
         <span className="app-name">Riesgo Total</span>
       </button>
 
