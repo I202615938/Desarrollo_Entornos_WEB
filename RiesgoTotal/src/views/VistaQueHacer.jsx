@@ -105,9 +105,3 @@ export default function VistaQueHacer() {
     </section>
   );
 }
-
-
-      {imagenAmpliada && <VisorImagen imagen={imagenAmpliada} onCerrar={() => setImagenAmpliada(null)} />}
-    </section>
-  );
-}
