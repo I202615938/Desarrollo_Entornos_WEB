@@ -50,7 +50,7 @@ export default function VistaContactos() {
       <div className="contactos-grid">
         {contactosEmergencia.map((c) => (
           <article key={c.id} className="card contacto-card">
-            <img className="contacto-logo" src={c.imagen} alt={`Logo de ${c.nombre}`} />
+            <img className="contacto-logo" src={import.meta.env.BASE_URL + c.imagen} alt={`Logo de ${c.nombre}`} />
             <h2>{c.nombre}</h2>
             <p className="contacto-numero">{c.numeroVisible ?? c.numero}</p>
             <p className="item-desc">{c.descripcion}</p>
