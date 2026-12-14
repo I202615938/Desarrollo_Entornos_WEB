@@ -1,4 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { collection, addDoc, onSnapshot, query, orderBy } from "firebase/firestore";
+import { db } from "./firebase";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import VistaInicio from "./views/VistaInicio";
@@ -6,7 +8,6 @@ import VistaMapa from "./views/VistaMapa";
 import VistaReportar from "./views/VistaReportar";
 import VistaQueHacer from "./views/VistaQueHacer";
 import VistaContactos from "./views/VistaContactos";
-import useLocalStorage from "./hooks/useLocalStorage";
 import alertasJson from "./data/alertas.json";
 import reportesJson from "./data/reportes.json";
 
@@ -27,7 +28,18 @@ function crearReportesIniciales() {
 export default function App() {
   const [vistaActiva, setVistaActiva] = useState("inicio");
   const [distritoMapa, setDistritoMapa] = useState(null);
-  const [reportes, setReportes] = useLocalStorage("riesgo-total-reportes", crearReportesIniciales);
+  const [reportesFirebase, setReportesFirebase] = useState([]);
+  const [reportesEjemplo] = useState(crearReportesIniciales);
+
+useEffect(() => {
+  const consulta = query(collection(db, "reportes"), orderBy("fecha", "desc"));
+  const desuscribir = onSnapshot(consulta, (snapshot) => {
+    setReportesFirebase(snapshot.docs.map((doc) => doc.data()));
+  });
+  return desuscribir;
+}, []);
+
+const reportes = [...reportesFirebase, ...reportesEjemplo];
 
   const navegar = (vista, distritoId = null) => {
     setVistaActiva(vista);
@@ -35,9 +47,13 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const agregarReporte = (reporte) => {
-    setReportes((anteriores) => [reporte, ...anteriores]);
-  };
+  const agregarReporte = async (reporte) => {
+  try {
+    await addDoc(collection(db, "reportes"), reporte);
+  } catch (error) {
+    console.error("No se pudo guardar el reporte:", error);
+  }
+};
 
   const renderBody = () => {
     switch (vistaActiva) {
