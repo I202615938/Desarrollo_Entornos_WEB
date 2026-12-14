@@ -3,6 +3,7 @@ import babel from '@rolldown/plugin-babel'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
+  base: '/Desarrollo_Entornos_WEB/',
   devtools: {
     apply: 'serve',
   },
