@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <span>Riesgo Local</span>
+      <span>Riesgo Total</span>
       <span aria-hidden="true">•</span>
       <span>Grupo 3</span>
       <span aria-hidden="true">•</span>
